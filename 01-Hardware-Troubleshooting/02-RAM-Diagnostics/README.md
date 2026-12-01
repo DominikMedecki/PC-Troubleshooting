@@ -56,13 +56,19 @@ The exact motherboard model, memory specifications and additional diagnostic res
 
 ## 5. Resolution and Verification
 
-The investigation established that the computer could operate with the 8 GB module alone and the two 4 GB modules together.
+The three modules would not operate together successfully. I therefore selected the two 4 GB modules, which had worked together during testing, retaining a total of 8 GB and using a dual-channel configuration instead of the single 8 GB module.
 
-A fully working 16 GB configuration and final repair have not been verified in the available case notes.
+| Configuration | Total capacity | Outcome |
+|---|---:|---|
+| One 8 GB module | 8 GB | Working single-module configuration |
+| Two 4 GB modules | 8 GB | Selected working configuration for dual-channel operation |
+| One 8 GB and two 4 GB modules | 16 GB | Unsuccessful configuration |
+
+Using the two 4 GB modules provided a practical workaround. The precise DIMM slot fault and full 16 GB capacity remained unresolved.
 
 ## 6. Final Outcome
 
-The investigation narrowed the problem from a general memory detection issue to a suspected RAM slot or memory-subsystem problem. Further verification would be required to confirm the faulty component and restore the expected memory capacity.
+The computer remained usable with two 4 GB modules. I chose this arrangement to retain 8 GB of memory while benefiting from dual-channel operation. The investigation narrowed the likely fault to the memory configuration or subsystem, and the original 16 GB configuration remained unresolved.
 
 ## 7. Lessons Learned
 
@@ -71,6 +77,7 @@ The investigation narrowed the problem from a general memory detection issue to 
 - Record which memory modules and slot combinations succeed or fail.
 - Consult the motherboard manual for supported memory configurations.
 - Distinguish a suspected cause from a confirmed component failure.
+- Consider memory configuration and channel operation when selecting a practical workaround.
 
 ## 8. Skills Demonstrated
 
@@ -87,4 +94,4 @@ The investigation narrowed the problem from a general memory detection issue to 
 **Case Study:** 02 – RAM Detection and DIMM Slot Diagnostics  
 **Category:** Hardware Troubleshooting  
 **Environment:** Personal Desktop Computer  
-**Status:** Investigation documented; root cause unconfirmed.
+**Status:** Working 8 GB configuration restored; root cause unconfirmed.
