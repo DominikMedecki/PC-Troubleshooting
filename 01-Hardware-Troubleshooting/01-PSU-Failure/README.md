@@ -1,5 +1,9 @@
 # PSU Failure Diagnosis and Replacement
 
+[Back to portfolio](../../README.md)
+
+**Outcome:** Power-on functionality restored after PSU substitution. BIOS checks confirmed basic hardware detection.
+
 ## 1. Problem Overview
 
 The computer failed to power on following a suspected issue with the power supply unit (PSU).
@@ -78,7 +82,7 @@ The problem remained, and the PSU continued clicking when the power button was p
 
 As the original PSU was modular, I wanted to investigate whether the issue could be isolated to an individual cable or connection.
 
-I used a multimeter to measure voltage at the connected PSU cables and modular connections.
+I used a multimeter to investigate PSU output voltages and modular cable connections during the fault diagnosis. This historical account records the diagnostic method and observations.
 
 I also had spare cables from the same manufacturer, which I had purchased separately as upgraded replacement cables.
 
@@ -104,7 +108,7 @@ The compressed-air cleaning was considered a possible contributing factor becaus
 
 ## 5. Resolution – PSU Replacement
 
-After completing the initial investigation, I obtained a replacement PSU with a similar power rating.
+After completing the initial investigation, I tested the computer with a working replacement PSU rated at 450 W.
 
 I disconnected and removed the original PSU before installing the replacement unit.
 
@@ -112,7 +116,7 @@ Once the replacement PSU was connected, I attempted to power on the computer.
 
 **The computer successfully powered on using the replacement PSU.**
 
-This demonstrated that replacing the original PSU resolved the immediate power-on issue.
+This substitution test provided the strongest evidence that the original PSU or its associated power-delivery connections were responsible for the immediate power-on failure. The exact internal failure mechanism was not established.
 
 ## 6. Post-Repair Verification
 
@@ -127,9 +131,7 @@ I checked the following:
 | GPU | Graphics card was detected |
 | Storage | Storage devices were detected |
 
-All the components I checked were detected and appeared to be functioning normally.
-
-This verification helped establish that the computer had recovered from the power issue without any obvious additional hardware problems.
+All the components I checked were detected in the BIOS. These observations verified basic hardware recognition following the PSU replacement. They did not constitute full component stress testing.
 
 ## 7. Final Outcome
 
@@ -137,9 +139,18 @@ The computer successfully powered on following replacement of the original PSU.
 
 The replacement resolved the immediate issue, and BIOS checks confirmed that the main hardware components were still being detected.
 
-No obvious additional hardware damage was identified during the verification process.
+No obvious additional hardware problem was identified during the BIOS checks. The precise cause of the original PSU failure remains unconfirmed.
 
-## 8. Lessons Learned
+## 8. Diagnostic Evidence and Confidence
+
+| Finding | Evidence | Confidence |
+|---|---|---|
+| Original power-delivery fault | Repeated failure to start and successful startup with the replacement PSU | High |
+| Possible contribution from compressed-air cleaning | Timing of the failure after cleaning | Unconfirmed |
+| Basic hardware recovery | Successful power-on and BIOS hardware recognition | Verified |
+| Exact internal PSU failure | No recorded voltage readings or internal component diagnosis | Unconfirmed |
+
+## 9. Lessons Learned
 
 This troubleshooting experience reinforced several important hardware diagnostic practices:
 
@@ -152,7 +163,7 @@ This troubleshooting experience reinforced several important hardware diagnostic
 - Always verify that other hardware components are still detected after replacing a potentially faulty PSU.
 - When cleaning a computer with compressed air, prevent fans from spinning freely at excessive speeds.
 
-## 9. Skills Demonstrated
+## 10. Skills Demonstrated
 
 - Hardware troubleshooting and fault investigation.
 - Power Supply Unit (PSU) diagnosis and replacement.
@@ -170,4 +181,5 @@ This troubleshooting experience reinforced several important hardware diagnostic
 **Project:** PC Troubleshooting Portfolio  
 **Case Study:** 01 – PSU Failure Diagnosis and Replacement  
 **Category:** Hardware Troubleshooting  
-**Environment:** Personal Desktop Computer
+**Environment:** Personal Desktop Computer  
+**Status:** Power-on issue resolved; precise failure mechanism unconfirmed.
