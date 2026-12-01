@@ -48,7 +48,7 @@ The aim is not simply to document what went wrong, but to demonstrate how I appr
 | [PSU Failure Diagnosis and Replacement](01-Hardware-Troubleshooting/01-PSU-Failure/README.md) | Hardware | Resolved – documented |
 | [RAM Detection and DIMM Slot Diagnostics](01-Hardware-Troubleshooting/02-RAM-Diagnostics/README.md) | Hardware | Working configuration restored |
 | Storage Troubleshooting | Hardware | Planned |
-| Windows Boot Problems | Windows | Documenting |
+| [Windows Boot Failure and SSD Replacement](02-Windows-Boot-Problems/README.md) | Windows / Storage | Resolved – documented |
 | Driver Troubleshooting | Windows | Planned |
 | Network Connectivity | Networking | Planned |
 
