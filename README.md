@@ -46,7 +46,7 @@ The aim is not simply to document what went wrong, but to demonstrate how I appr
 | Case Study | Area | Status |
 |---|---|---|
 | [PSU Failure Diagnosis and Replacement](01-Hardware-Troubleshooting/01-PSU-Failure/README.md) | Hardware | Resolved – documented |
-| [RAM Detection and DIMM Slot Diagnostics](01-Hardware-Troubleshooting/02-RAM-Diagnostics/README.md) | Hardware | Investigation documented |
+| [RAM Detection and DIMM Slot Diagnostics](01-Hardware-Troubleshooting/02-RAM-Diagnostics/README.md) | Hardware | Working configuration restored |
 | Storage Troubleshooting | Hardware | Planned |
 | Windows Boot Problems | Windows | Documenting |
 | Driver Troubleshooting | Windows | Planned |
